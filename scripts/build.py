@@ -20,4 +20,14 @@ for tag in re.findall(r'<img\b[^>]*>',html):
  if src: assert (out/src[1]).is_file(),src[1]
 assert '__CURRICULUM_JSON__' not in html and '__RESOURCES_JSON__' not in html
 assert html.index('<dialog id="viewer">') < html.index('<script>')
+# Copy published lesson sources and render downloadable PNG assets.
+for lesson in sorted((root/'lessons').iterdir()):
+ if not lesson.is_dir(): continue
+ target=out/'lessons'/lesson.name
+ shutil.copytree(lesson,target,ignore=shutil.ignore_patterns('cards.json'))
+from render_cards import render_cards
+render_cards(root,out)
+for item in L:
+ if item.get('url'): assert (out/item['url']/'index.html').is_file()
+assert len(list((out/'lessons/01/cards').glob('*.png')))==6
 print(f'Built {len(L)} lessons, {len(R)} references, {len(C)} gallery assets into dist/')

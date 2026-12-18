@@ -10,9 +10,13 @@
     "refs": [
       "getty",
       "light",
-      "apple"
+      "apple",
+      "shore",
+      "levoy",
+      "fanho"
     ],
-    "status": "课程规划"
+    "status": "已发布讲义",
+    "url": "lessons/01/"
   },
   {
     "id": "02",
