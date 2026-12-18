@@ -1,0 +1,574 @@
+[
+  {
+    "id": "01",
+    "level": 1,
+    "title": "看见光",
+    "theme": "光与影如何改变寻常事物",
+    "science": "光源方向与明暗关系",
+    "skill": "点击对焦",
+    "genre": "光影",
+    "refs": [
+      "getty",
+      "light",
+      "apple"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "02",
+    "level": 1,
+    "title": "画面的边界",
+    "theme": "取景就是选择；画内与画外",
+    "science": "视场角与裁剪",
+    "skill": "4:3 默认画幅",
+    "genre": "城市",
+    "refs": [
+      "shore",
+      "apple"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "03",
+    "level": 1,
+    "title": "点、线、面",
+    "theme": "从现实提炼形式与秩序",
+    "science": "投影几何",
+    "skill": "网格",
+    "genre": "城市",
+    "refs": [
+      "freeman",
+      "arnheim",
+      "getty"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "04",
+    "level": 1,
+    "title": "谁是画面的主角",
+    "theme": "视觉重心、显著性与背景",
+    "science": "局部对比度",
+    "skill": "拖动曝光小太阳",
+    "genre": "静物",
+    "refs": [
+      "arnheim",
+      "apple"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "05",
+    "level": 1,
+    "title": "留白与平衡",
+    "theme": "空间不是空无；非对称平衡",
+    "science": "角尺度与对比",
+    "skill": "改变拍摄距离",
+    "genre": "风景",
+    "refs": [
+      "met",
+      "freeman"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "06",
+    "level": 1,
+    "title": "光从哪里来",
+    "theme": "顺光、侧光、逆光与体积",
+    "science": "表面法线与入射角",
+    "skill": "AE/AF 锁定",
+    "genre": "光影",
+    "refs": [
+      "light",
+      "levoy",
+      "apple"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "07",
+    "level": 1,
+    "title": "色彩与感受",
+    "theme": "冷暖、统一、色彩重点",
+    "science": "光谱与视觉适应",
+    "skill": "相册色温",
+    "genre": "静物",
+    "refs": [
+      "arnheim",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "08",
+    "level": 1,
+    "title": "一瞬间的意义",
+    "theme": "人的姿态与环境的关系",
+    "science": "运动与曝光时间",
+    "skill": "连拍（按机型说明）",
+    "genre": "人文",
+    "refs": [
+      "icp",
+      "shore"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "09",
+    "level": 1,
+    "title": "景深与空间",
+    "theme": "前中远景、遮挡与尺度",
+    "science": "透视与拍摄距离",
+    "skill": "1x 与 2x 对照",
+    "genre": "风景",
+    "refs": [
+      "levoy",
+      "freeman",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "10",
+    "level": 1,
+    "title": "第一次摄影工作坊",
+    "theme": "从一张照片到三张相互呼应的作品",
+    "science": "复用观察",
+    "skill": "收藏与选片",
+    "genre": "综合",
+    "refs": [
+      "yale",
+      "moma"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "11",
+    "level": 2,
+    "title": "光的软硬",
+    "theme": "质感、边缘与阴影过渡",
+    "science": "光源视角大小、半影",
+    "skill": "保持对焦并比较窗光",
+    "genre": "静物",
+    "refs": [
+      "light",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "12",
+    "level": 2,
+    "title": "曝光与影调",
+    "theme": "高调、低调、灰阶",
+    "science": "光子、曝光量、ISO 与增益",
+    "skill": "曝光补偿 EV",
+    "genre": "光影",
+    "refs": [
+      "levoy",
+      "apple"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "13",
+    "level": 2,
+    "title": "镜头与透视",
+    "theme": "建筑的尺度和空间压缩感",
+    "science": "焦距、视场与站位的区别",
+    "skill": "0.5x / 1x 对照",
+    "genre": "城市",
+    "refs": [
+      "levoy",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "14",
+    "level": 2,
+    "title": "景深与虚实",
+    "theme": "焦点与视觉层次",
+    "science": "弥散圆、孔径、距离",
+    "skill": "人像模式景深",
+    "genre": "静物",
+    "refs": [
+      "levoy",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "15",
+    "level": 2,
+    "title": "反射与透明",
+    "theme": "水、玻璃、金属的视觉语言",
+    "science": "镜面/漫反射、菲涅耳反射",
+    "skill": "移动站位控制反光",
+    "genre": "光影",
+    "refs": [
+      "light",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "16",
+    "level": 2,
+    "title": "大气与远山",
+    "theme": "浓淡、空气感与层次",
+    "science": "瑞利散射、气溶胶散射",
+    "skill": "4x 长焦取景",
+    "genre": "风景",
+    "refs": [
+      "levoy",
+      "met",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "17",
+    "level": 2,
+    "title": "时间的形状",
+    "theme": "凝固、拖影、流动",
+    "science": "积分曝光与运动模糊",
+    "skill": "实况照片长曝光效果",
+    "genre": "人文",
+    "refs": [
+      "levoy",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "18",
+    "level": 2,
+    "title": "夜色与噪声",
+    "theme": "暗部与人工光的美",
+    "science": "光子噪声、读出噪声、合帧",
+    "skill": "夜间模式",
+    "genre": "城市",
+    "refs": [
+      "levoy",
+      "night"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "19",
+    "level": 2,
+    "title": "从传感器到照片",
+    "theme": "自然感与计算成像的取舍",
+    "science": "采样、HDR、色调映射",
+    "skill": "ProRAW 对照（选修）",
+    "genre": "光影",
+    "refs": [
+      "levoy",
+      "proraw",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "20",
+    "level": 2,
+    "title": "后期是第二次观看",
+    "theme": "局部重心与影调统一",
+    "science": "动态范围与显示映射",
+    "skill": "高光、阴影",
+    "genre": "综合",
+    "refs": [
+      "shore",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "21",
+    "level": 3,
+    "title": "摄影与观看",
+    "theme": "照片如何塑造我们对现实的理解",
+    "science": "技术选择与再现",
+    "skill": "同场景两种画幅",
+    "genre": "人文",
+    "refs": [
+      "berger",
+      "sontag",
+      "moma"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "22",
+    "level": 3,
+    "title": "东方空间",
+    "theme": "虚实、疏密、气韵与经营位置",
+    "science": "大气透视复用",
+    "skill": "裁剪与留白",
+    "genre": "风景",
+    "refs": [
+      "met",
+      "arnheim"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "23",
+    "level": 3,
+    "title": "光影的戏剧性",
+    "theme": "明暗作为画面结构",
+    "science": "亮度对比与适应",
+    "skill": "黑点、对比度",
+    "genre": "光影",
+    "refs": [
+      "fanho",
+      "light"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "24",
+    "level": 3,
+    "title": "色彩的诗学",
+    "theme": "克制不等于低饱和",
+    "science": "色彩恒常性与色域",
+    "skill": "饱和度、自然饱和度",
+    "genre": "城市",
+    "refs": [
+      "arnheim",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "25",
+    "level": 3,
+    "title": "风景不只是风景",
+    "theme": "人与自然、时间、地方感",
+    "science": "季节与光照变化",
+    "skill": "拍摄时间选择",
+    "genre": "风景",
+    "refs": [
+      "met",
+      "shore"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "26",
+    "level": 3,
+    "title": "城市的抽象",
+    "theme": "反复、破碎、遮挡、反射",
+    "science": "视场与镜面成像",
+    "skill": "水平与透视校正",
+    "genre": "城市",
+    "refs": [
+      "freeman",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "27",
+    "level": 3,
+    "title": "人的尊严与瞬间",
+    "theme": "叙事、语境、纪实伦理",
+    "science": "运动控制复用",
+    "skill": "快速取景与连续选片",
+    "genre": "人文",
+    "refs": [
+      "icp",
+      "sontag",
+      "loc"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "28",
+    "level": 3,
+    "title": "日常静物的精神",
+    "theme": "材质、象征、物与空间",
+    "science": "反射与光质复用",
+    "skill": "微距与近摄",
+    "genre": "静物",
+    "refs": [
+      "light",
+      "macro"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "29",
+    "level": 3,
+    "title": "抽象光影",
+    "theme": "从具象提炼光的形式",
+    "science": "折射、影子与焦散",
+    "skill": "清晰度、锐度",
+    "genre": "光影",
+    "refs": [
+      "light",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "30",
+    "level": 3,
+    "title": "风格不是滤镜",
+    "theme": "从作品群中辨识个人语言",
+    "science": "成像链一致性",
+    "skill": "摄影风格与复制编辑",
+    "genre": "综合",
+    "refs": [
+      "rca",
+      "ual",
+      "iphone"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "31",
+    "level": 4,
+    "title": "何藩：光与城市",
+    "theme": "几何与人文的相遇",
+    "science": "侧逆光与投影复用",
+    "skill": "等待光线与人物",
+    "genre": "城市",
+    "refs": [
+      "fanho",
+      "yale"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "32",
+    "level": 4,
+    "title": "风景大师比较",
+    "theme": "从宏大风景到极简空间",
+    "science": "远近层次与影调复用",
+    "skill": "同景不同焦段",
+    "genre": "风景",
+    "refs": [
+      "met",
+      "shore"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "33",
+    "level": 4,
+    "title": "人文摄影大师比较",
+    "theme": "瞬间、社会语境与真实",
+    "science": "时间与运动复用",
+    "skill": "现场编辑与保留原片",
+    "genre": "人文",
+    "refs": [
+      "icp",
+      "loc",
+      "sontag"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "34",
+    "level": 4,
+    "title": "静物大师比较",
+    "theme": "物的形、质与精神",
+    "science": "反射模型复用",
+    "skill": "固定机位与系列拍摄",
+    "genre": "静物",
+    "refs": [
+      "light",
+      "getty",
+      "shore"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "35",
+    "level": 4,
+    "title": "东方写意专题",
+    "theme": "从传统绘画到现代摄影的转换",
+    "science": "虚实与视觉对比复用",
+    "skill": "同题材不同影调",
+    "genre": "光影",
+    "refs": [
+      "met",
+      "fanho"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "36",
+    "level": 4,
+    "title": "个人主题立项",
+    "theme": "提出创作问题，而不是预设滤镜",
+    "science": "选择适合主题的成像策略",
+    "skill": "建立项目相册",
+    "genre": "综合",
+    "refs": [
+      "rca",
+      "ual"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "37",
+    "level": 4,
+    "title": "摄影田野与实验",
+    "theme": "重访同一场景，比较光与时间",
+    "science": "控制变量与观察记录",
+    "skill": "保留相机设置",
+    "genre": "综合",
+    "refs": [
+      "yale",
+      "levoy"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "38",
+    "level": 4,
+    "title": "摄影编辑与组照",
+    "theme": "排序、节奏、关联与叙事",
+    "science": "观看顺序与输出一致性",
+    "skill": "选片与相册编辑",
+    "genre": "综合",
+    "refs": [
+      "icp",
+      "shore"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "39",
+    "level": 4,
+    "title": "艺术批评与重拍",
+    "theme": "描述、分析、解释、评价与迭代",
+    "science": "复核技术假设",
+    "skill": "修图与重拍分离",
+    "genre": "综合",
+    "refs": [
+      "yale",
+      "getty"
+    ],
+    "status": "课程规划"
+  },
+  {
+    "id": "40",
+    "level": 4,
+    "title": "个人摄影集与展览",
+    "theme": "策展、艺术家陈述、作品传播",
+    "science": "输出色彩和显示限制",
+    "skill": "高质量导出、保留原件",
+    "genre": "综合",
+    "refs": [
+      "risd",
+      "ual",
+      "rca"
+    ],
+    "status": "课程规划"
+  }
+]

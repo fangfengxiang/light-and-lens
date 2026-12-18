@@ -1,0 +1,37 @@
+{
+  "city": {
+    "title": "城市 · 暮光广场",
+    "path": "assets/city.webp",
+    "provenance": "fangfengxiang 原摄素材，授权 AI 艺术重构",
+    "classification": "创意重构；非原始纪实摄影",
+    "publication": "用户明确授权用于本站"
+  },
+  "land": {
+    "title": "风景 · 湖畔天光",
+    "path": "assets/land.webp",
+    "provenance": "fangfengxiang 原摄素材，授权 AI 艺术重构",
+    "classification": "创意重构；非原始纪实摄影",
+    "publication": "用户明确授权用于本站"
+  },
+  "human": {
+    "title": "人文 · 旅途一瞬",
+    "path": "assets/human.webp",
+    "provenance": "fangfengxiang 原摄素材，授权 AI 艺术重构",
+    "classification": "创意重构；非原始纪实摄影",
+    "publication": "用户明确授权用于本站"
+  },
+  "still": {
+    "title": "静物 · 窗边一花",
+    "path": "assets/still.webp",
+    "provenance": "fangfengxiang 原摄素材，授权 AI 艺术重构",
+    "classification": "创意重构；非原始纪实摄影",
+    "publication": "用户明确授权用于本站"
+  },
+  "light": {
+    "title": "光影 · 竹影飞檐",
+    "path": "assets/light.webp",
+    "provenance": "fangfengxiang 原摄素材，授权 AI 艺术重构",
+    "classification": "创意重构；非原始纪实摄影",
+    "publication": "用户明确授权用于本站"
+  }
+}

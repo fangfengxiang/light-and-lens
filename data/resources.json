@@ -1,0 +1,158 @@
+{
+  "risd": [
+    "院校",
+    "RISD 摄影 BFA",
+    "https://www.risd.edu/academics/photography/bachelors-program",
+    "视觉素养、历史语境、独立项目"
+  ],
+  "yale": [
+    "院校",
+    "耶鲁摄影课程目录",
+    "https://catalog.yale.edu/art/course-descriptions/photography/",
+    "工作坊与作品评议"
+  ],
+  "rca": [
+    "院校",
+    "英国皇家艺术学院 Photography MA",
+    "https://www.rca.ac.uk/study/programme-finder/photography-ma/",
+    "批判实践与跨学科研究"
+  ],
+  "ual": [
+    "院校",
+    "伦敦艺术大学 MA Photography",
+    "https://www.arts.ac.uk/subjects/photography/postgraduate/ma-photography-lcc",
+    "个人研究、主要项目"
+  ],
+  "icp": [
+    "院校",
+    "ICP Visual Storytelling Intensive",
+    "https://www.icp.org/school/visual-storytelling-intensive",
+    "叙事与专题创作"
+  ],
+  "moma": [
+    "课程",
+    "MoMA · Seeing Through Photographs",
+    "https://www.coursera.org/learn/photography",
+    "图像的意义、语境与历史；平台可能收费"
+  ],
+  "getty": [
+    "课程",
+    "Getty · Exploring Photographs",
+    "https://www.getty.edu/education/teachers/classroom_resources/curricula/exploring_photographs/lesson01.html",
+    "从观察到形式分析"
+  ],
+  "levoy": [
+    "课程",
+    "Marc Levoy · Lectures on Digital Photography",
+    "https://sites.google.com/site/marclevoylectures/home",
+    "光学、传感器、视觉、计算摄影公开讲座"
+  ],
+  "stanford": [
+    "课程",
+    "Stanford CS178 原始课程简介",
+    "https://www.graphics.stanford.edu/courses/cs178/description.html",
+    "核对教学范围"
+  ],
+  "light": [
+    "教材",
+    "Light — Science & Magic · 第6版",
+    "https://www.routledge.com/Light-Science-and-Magic-An-Introduction-to-Photographic-Lighting/Hunter-Biver-Fuqua-Reid/p/book/9780367860271",
+    "摄影用光与材质；出版社入口"
+  ],
+  "freeman": [
+    "教材",
+    "Michael Freeman · The Photographer’s Eye: Graphic Guide",
+    "https://www.routledge.com/The-Photographers-Eye-Graphic-Guide-Composition-and-Design-for-Better/Freeman/p/book/9780240824604",
+    "构图与视觉设计；出版社入口"
+  ],
+  "arnheim": [
+    "教材",
+    "Rudolf Arnheim · Art and Visual Perception",
+    "https://www.ucpress.edu/book/9780520243835/art-and-visual-perception-second-edition",
+    "视觉重量、平衡、感知"
+  ],
+  "shore": [
+    "教材",
+    "Stephen Shore · The Nature of Photographs",
+    "https://www.phaidon.com/en-us/products/the-nature-of-photographs",
+    "摄影图像的形式与观看"
+  ],
+  "berger": [
+    "教材",
+    "John Berger · Ways of Seeing",
+    "https://www.penguin.co.uk/books/56465/ways-of-seeing-by-berger-john/9780141035796",
+    "观看与文化"
+  ],
+  "sontag": [
+    "教材",
+    "Susan Sontag · On Photography",
+    "https://www.penguin.co.uk/books/56464/on-photography-by-susan-sontag-ed--susan-sontag/9780141035789",
+    "摄影哲学、现实与伦理"
+  ],
+  "met": [
+    "美学",
+    "The Met · Landscape Painting in Chinese Art",
+    "https://www.metmuseum.org/essays/landscape-painting-in-chinese-art",
+    "中国山水与文人美学"
+  ],
+  "fanho": [
+    "作品",
+    "何藩 · Approaching Shadow",
+    "https://www.mplus.org.hk/en/collection/objects/approaching-shadow-2015446/",
+    "M+ 藏品档案；原作链接，不转载"
+  ],
+  "loc": [
+    "作品",
+    "美国国会图书馆 · Migrant Mother",
+    "https://guides.loc.gov/migrant-mother",
+    "纪实影像及历史语境"
+  ],
+  "ippa": [
+    "手机作品",
+    "IPPAWARDS 获奖档案",
+    "https://ippawards.com/winners-archive",
+    "独立 iPhone 摄影赛事"
+  ],
+  "night": [
+    "手机作品",
+    "Apple 夜间模式挑战赛 2020",
+    "https://www.apple.com/newsroom/2020/03/apple-reveals-the-best-night-mode-photos-shot-on-iphone/",
+    "夜景案例"
+  ],
+  "macro": [
+    "手机作品",
+    "Apple 微距挑战赛 2022",
+    "https://www.apple.com/newsroom/2022/04/apple-unveils-the-best-photos-from-the-shot-on-iphone-macro-challenge/",
+    "微观形态案例"
+  ],
+  "apple": [
+    "手机指南",
+    "Apple 相机工具使用指南",
+    "https://support.apple.com/guide/iphone/use-camera-tools-iph3dc593597/ios",
+    "对焦、曝光、辅助工具；版本可能不同"
+  ],
+  "iphone": [
+    "手机指南",
+    "iPhone 17 Pro 技术规格",
+    "https://support.apple.com/en-us/125090",
+    "镜头、传感器与功能的官方依据"
+  ],
+  "proraw": [
+    "手机指南",
+    "Apple ProRAW 使用指南",
+    "https://support.apple.com/guide/iphone/take-apple-proraw-photos-iphae1e882a3/ios",
+    "RAW 与计算摄影"
+  ],
+  "metrights": [
+    "版权",
+    "The Met Open Access",
+    "https://www.metmuseum.org/hubs/open-access",
+    "逐件确认 OA/CC0"
+  ],
+  "gettyrights": [
+    "版权",
+    "Getty Open Content",
+    "https://www.getty.edu/projects/open-content-program/faqs/",
+    "逐件确认开放标识"
+  ]
+}
