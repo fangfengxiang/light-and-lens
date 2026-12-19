@@ -34,11 +34,20 @@ for lesson in sorted((root/'lessons').iterdir()):
 for item in L:
  if item.get('url'): assert (out/item['url']/'index.html').is_file()
 # Publish personal photography collection and validate all local image references.
-shutil.copytree(root/'site/collection',out/'collection')
+shutil.copytree(root/'site/collection',out/'collection',ignore=shutil.ignore_patterns('README.md'))
 catalog=json.loads((out/'collection/catalog.json').read_text())
 assert len({x['id'] for x in catalog})==len(catalog)
 for work in catalog:
  for key in ('original','display','analysis','alternative'):
   if work.get(key): assert (out/'collection/images'/work[key]).is_file(),work[key]
  assert (out/'lessons'/work['lesson']/'index.html').is_file()
+# Keep personal photography in its gallery, not in public teaching content.
+for page in (out/'lessons').glob('*/index.html'):
+ body=page.read_text(encoding='utf-8')
+ assert not re.search(r"""\bid\s*=\s*['"]workshop['"]|/collection/(?:images/|#work-)""",body), page
+ assert len(re.findall(r"""\bhref\s*=\s*['"][^'"]*/collection/['"]""",body))<=1, page
+# Scan the published text files, not only the website's visible home page.
+for published in out.rglob('*'):
+ if published.is_file() and published.suffix in {'.html','.md','.json','.svg','.xml','.txt','.js','.css'}:
+  assert not re.search(r'武夷梅[占章]',published.read_text(encoding='utf-8')),published
 print(f'Built {len(L)} lessons, {len(R)} references, {len(C)} gallery assets into dist/')
