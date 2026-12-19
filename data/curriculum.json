@@ -28,9 +28,12 @@
     "genre": "城市",
     "refs": [
       "shore",
-      "apple"
+      "apple",
+      "levoy",
+      "freeman"
     ],
-    "status": "课程规划"
+    "status": "已发布讲义",
+    "url": "lessons/02/"
   },
   {
     "id": "03",

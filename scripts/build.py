@@ -26,8 +26,11 @@ for lesson in sorted((root/'lessons').iterdir()):
  target=out/'lessons'/lesson.name
  shutil.copytree(lesson,target,ignore=shutil.ignore_patterns('cards.json'))
 from render_cards import render_cards
-render_cards(root,out)
+for lesson in sorted((root/'lessons').iterdir()):
+ if (lesson/'cards.json').is_file():
+  render_cards(root,out,lesson.name)
+  expected=json.loads((lesson/'cards.json').read_text())
+  assert len(list((out/'lessons'/lesson.name/'cards').glob('*.png')))==len(expected)
 for item in L:
  if item.get('url'): assert (out/item['url']/'index.html').is_file()
-assert len(list((out/'lessons/01/cards').glob('*.png')))==6
 print(f'Built {len(L)} lessons, {len(R)} references, {len(C)} gallery assets into dist/')
