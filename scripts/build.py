@@ -33,4 +33,12 @@ for lesson in sorted((root/'lessons').iterdir()):
   assert len(list((out/'lessons'/lesson.name/'cards').glob('*.png')))==len(expected)
 for item in L:
  if item.get('url'): assert (out/item['url']/'index.html').is_file()
+# Publish personal photography collection and validate all local image references.
+shutil.copytree(root/'site/collection',out/'collection')
+catalog=json.loads((out/'collection/catalog.json').read_text())
+assert len({x['id'] for x in catalog})==len(catalog)
+for work in catalog:
+ for key in ('original','display','analysis','alternative'):
+  if work.get(key): assert (out/'collection/images'/work[key]).is_file(),work[key]
+ assert (out/'lessons'/work['lesson']/'index.html').is_file()
 print(f'Built {len(L)} lessons, {len(R)} references, {len(C)} gallery assets into dist/')
